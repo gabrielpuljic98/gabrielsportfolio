@@ -15,7 +15,7 @@
     }
     * { box-sizing: border-box; }
     html, body { margin: 0; }
-    body { font: 400 9.3pt/1.42 "IBM Plex Sans", system-ui, sans-serif; color: var(--text); -webkit-print-color-adjust: exact; print-color-adjust: exact; }
+    body { font: 400 9.1pt/1.38 "IBM Plex Sans", system-ui, sans-serif; color: var(--text); -webkit-print-color-adjust: exact; print-color-adjust: exact; }
     a { color: inherit; text-decoration: none; }
     p { margin: 0; }
     .page { width: 210mm; height: 297mm; display: grid; grid-template-columns: 68mm 1fr; overflow: hidden; position: relative; }
@@ -40,12 +40,12 @@
 
     /* Main */
     main { padding: 12mm 11mm 9mm 10mm; }
-    h1 { margin: 0; font-size: 24pt; line-height: 1.05; letter-spacing: -0.02em; background: var(--gradient); -webkit-background-clip: text; background-clip: text; color: transparent; }
+    h1 { margin: 0; font-size: 24pt; line-height: 1.05; letter-spacing: -0.02em; background: var(--gradient); -webkit-background-clip: text; background-clip: text; color: transparent; -webkit-text-fill-color: transparent; }
     .role { margin-top: 1.6mm; font: 700 11pt "JetBrains Mono", monospace; color: var(--text); }
     .summary { margin-top: 3.4mm; color: var(--muted); }
-    h2 { display: flex; align-items: center; gap: 2.5mm; margin: 5mm 0 2.4mm; font: 700 8.4pt "JetBrains Mono", monospace; letter-spacing: 0.12em; text-transform: uppercase; color: var(--pink); }
+    h2 { display: flex; align-items: center; gap: 2.5mm; margin: 4mm 0 2mm; font: 700 8.4pt "JetBrains Mono", monospace; letter-spacing: 0.12em; text-transform: uppercase; color: var(--pink); }
     h2::after { content: ""; flex: 1; height: 0.3mm; background: var(--line); }
-    .entry + .entry { margin-top: 3mm; }
+    .entry + .entry { margin-top: 2.2mm; }
     .entry-head { display: flex; justify-content: space-between; align-items: baseline; gap: 4mm; }
     .entry-head h3 { margin: 0; font-size: 10.4pt; }
     .entry-head .when { font: 500 8.3pt "JetBrains Mono", monospace; color: var(--indigo); white-space: nowrap; }
@@ -60,7 +60,7 @@
 <body>
   <div class="page">
     <aside>
-      <div class="photo"><img src="../img/1791964412121.jpg" alt="Gabriel Vlahić-Puljić"></div>
+      <div class="photo"><img src="../img/portrait-light.jpg" alt="Gabriel Vlahić-Puljić"></div>
 
       <h2>Contact</h2>
       <ul class="contact">
@@ -75,7 +75,11 @@
       <h2>Skills</h2>
       <div class="skill-group">
         <h3>Front-end</h3>
-        <div class="chips"><span class="chip">HTML5</span><span class="chip">CSS3</span><span class="chip">JavaScript</span><span class="chip">Responsive design</span><span class="chip">Accessibility</span><span class="chip">SEO basics</span></div>
+        <div class="chips"><span class="chip">HTML5</span><span class="chip">CSS3</span><span class="chip">JavaScript</span><span class="chip">Responsive design</span><span class="chip">Accessibility</span></div>
+      </div>
+      <div class="skill-group">
+        <h3>SEO</h3>
+        <div class="chips"><span class="chip">Technical SEO</span><span class="chip">Keyword research</span><span class="chip">On-page SEO</span><span class="chip">Search Console</span><span class="chip">Semrush</span></div>
       </div>
       <div class="skill-group">
         <h3>Tools</h3>
@@ -97,20 +101,20 @@
 
     <main>
       <h1>Gabriel<br>Vlahić-Puljić</h1>
-      <p class="role">Front-end Web Developer</p>
-      <p class="summary">Front-end web developer building responsive, accessible websites with HTML, CSS and JavaScript, as well as Webflow. Designed, built and launched SafeLeap, a privacy-first web app for planning a career change. Brings ten years of experience running a restaurant (leading a team, working with customers every day and keeping the technology running) and IT support training from Sportradar. Looking for a remote junior front-end or web developer role.</p>
+      <p class="role">SEO Specialist &amp; Web Developer</p>
+      <p class="summary">SEO specialist and web developer, certified in SEO Essentials with Semrush Academy. Built SafeLeap, a privacy-first web app, and runs its SEO: technical fixes, keyword research and Search Console tracking. Also builds accessible websites with HTML, CSS, JavaScript and Webflow. Ten years of restaurant management (team leadership, customer service, technology support) and IT support training from Sportradar. Looking for a remote SEO specialist or web developer role.</p>
 
       <h2>Projects</h2>
       <div class="entry">
         <div class="entry-head"><h3>SafeLeap · Web app</h3><span class="when">2026</span></div>
         <p class="where"><a href="https://safeleap.app">safeleap.app</a> · Live product</p>
         <ul class="points">
-          <li>Calculator that shows how many months someone can live without income before changing career</li>
-          <li>15 career goals, each adjusting how long the new path usually takes to start paying</li>
-          <li>Privacy first: all calculations run in the browser, no user data is stored or sent</li>
-          <li>Content structured for search: guides and FAQ answering real questions</li>
+          <li>Calculator showing how many months someone can live without income before a career change; 15 career goals adjust how long the new path takes to start paying</li>
+          <li>Privacy first: calculations run in the browser, no user data is stored or sent</li>
+          <li>SEO: fixed indexing, redirect and structured-data issues; keyword research; Search Console tracking</li>
+          <li>Search-focused guides and FAQ answering real questions, connected with internal links</li>
         </ul>
-        <p class="stack">HTML · CSS · JavaScript · SEO</p>
+        <p class="stack">SEO · Search Console · HTML · CSS · JavaScript</p>
       </div>
       <div class="entry">
         <div class="entry-head"><h3>Personal Portfolio</h3><span class="when">2026</span></div>
@@ -135,6 +139,10 @@
       </div>
 
       <h2>Training</h2>
+      <div class="entry">
+        <div class="entry-head"><h3>SEO Essentials with Semrush</h3><span class="when">Nov 2026</span></div>
+        <p class="where">Semrush Academy · Certificate (ID 1d0ece544a, valid until Nov 2027)</p>
+      </div>
       <div class="entry">
         <div class="entry-head"><h3>IT Technician Support Bootcamp</h3><span class="when">Sep 2026</span></div>
         <p class="where">Sportradar · Certificate of completion</p>
